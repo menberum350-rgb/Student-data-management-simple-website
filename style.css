@@ -1,0 +1,128 @@
+/* ===== Global Styles ===== */
+* {
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: rgb(63, 150, 96);
+    color: #ffffff;
+}
+
+/* ===== Container ===== */
+.container {
+    margin: 20px 50px;
+}
+
+/* ===== Headings & Text ===== */
+h1 {
+    margin-bottom: 10px;
+}
+
+.description {
+    max-width: 900px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* ===== Input Section ===== */
+.input-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.input-container input,
+.input-container select {
+    background-color: rgb(36, 94, 128);
+    border: 1px solid #ffffff;
+    height: 40px;
+    padding-left: 10px;
+    color: #ffffff;
+}
+
+/* ===== Buttons ===== */
+.button {
+    height: 40px;
+    width: 300px;
+    margin-top: 30px;
+    background-color: #ffffff;
+    color: rgb(36, 94, 128);
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #e0e0e0;
+}
+
+button {
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* ===== Search ===== */
+.search {
+    width: 100%;
+    background-color: rgb(36, 94, 128);
+    border: 1px solid #ffffff;
+    height: 40px;
+    margin: 20px 0 30px 0;
+    padding-left: 10px;
+    color: #ffffff;
+}
+
+/* ===== Table ===== */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #ffffff;
+}
+
+th,
+td {
+    padding: 10px;
+    text-align: center;
+    border-right: 1px solid #ffffff;
+}
+
+th {
+    border-bottom: 1px solid #ffffff;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* ===== Action Buttons ===== */
+td button {
+    margin: 5px;
+    background-color: #ffffff;
+    color: rgb(36, 94, 128);
+    border-radius: 4px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+    .input-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .input-container {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        margin: 20px;
+    }
+}
